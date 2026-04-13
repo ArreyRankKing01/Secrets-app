@@ -1,0 +1,40 @@
+<%- include('partials/header') %>
+
+<div class="container py-5">
+  <div class="jumbotron shadow-sm p-5 text-center">
+
+    <i class="fas fa-key fa-6x mb-4 text-dark"></i>
+
+    <h1 class="display-4 mb-3">Submit Your Secret</h1>
+    <p class="lead text-muted mb-4">
+      Share a thought, confession, or feeling — anonymously and securely.
+    </p>
+
+    <form action="/submit" method="POST" class="mt-4">
+
+      <div class="form-group mb-4">
+        <textarea
+          class="form-control text-center"
+          name="secret"
+          rows="4"
+          placeholder="Type your secret here..."
+          required
+        ></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-dark btn-lg px-5">
+        Save Secret
+      </button>
+
+    </form>
+
+    <div class="mt-4">
+      <a href="/secrets" class="text-decoration-none text-secondary">
+        ← Back to Secrets
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<%- include('partials/footer') %>
